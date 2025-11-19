@@ -1,0 +1,144 @@
+/* FONTES PIXEL */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #050505;
+    color: #fff;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: radial-gradient(circle, #1a0000, #000);
+    border-bottom: 3px solid #ff0037;
+    box-shadow: 0 0 25px #ff0037;
+}
+
+.logo {
+    font-family: "Press Start 2P", monospace;
+    color: #ff0037;
+    font-size: 2.5rem;
+    text-shadow: 0 0 12px #ff0037;
+}
+
+.logo span {
+    color: #00d9ff;
+    text-shadow: 0 0 12px #00d9ff;
+}
+
+.btn-primary {
+    background: #ff0037;
+    padding: 12px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    box-shadow: 0 0 12px #ff0037;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    box-shadow: 0 0 20px #ff0037;
+    transform: scale(1.05);
+}
+
+/* SEÇÕES */
+.section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    font-family: "Press Start 2P";
+    color: #ff0037;
+    text-shadow: 0 0 10px #ff0037;
+    font-size: 1.3rem;
+}
+
+/* BENEFÍCIOS */
+.benefits li {
+    font-size: 1.1rem;
+    margin: 12px 0;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    width: 260px;
+    background: #0b0b0b;
+    border: 2px solid #ff0037;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #ff0037;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px #00d9ff;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* FORMULÁRIO */
+form {
+    background: #0a0a0a;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #ff0037;
+    box-shadow: 0 0 15px #ff0037;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    background: #111;
+    border: 2px solid #333;
+    color: white;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+input:focus, select:focus {
+    border-color: #ff0037;
+    box-shadow: 0 0 8px #ff0037;
+}
+
+.mensagem {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    color: #00ff78;
+    text-shadow: 0 0 8px #00ff78;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #050505;
+    border-top: 2px solid #ff0037;
+    box-shadow: 0 0 20px #ff0037;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    .logo { font-size: 1.7rem; }
+    h2 { font-size: 1rem; }
+    .card { width: 100%; }
+}
