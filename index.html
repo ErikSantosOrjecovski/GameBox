@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameBox - Jogos Indies Todo Mês</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <h1 class="logo">GAME<span>BOX</span></h1>
+    <p>Descubra jogos incríveis todo mês com estilo neon gamer!</p>
+    <a href="#formulario" class="btn-primary">Assine Agora</a>
+</header>
+
+<section class="section">
+    <h2>🎁 Benefícios</h2>
+    <ul class="benefits">
+        <li>🎮 Jogos Exclusivos selecionados a dedo</li>
+        <li>💵 Preço acessível e justo</li>
+        <li>🚀 Acesso antecipado a lançamentos</li>
+    </ul>
+</section>
+
+<section class="section">
+    <h2>🔥 Destaques do Mês</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://picsum.photos/250/150?random=11" alt="Jogo">
+            <h3>Pixel Runner</h3>
+            <p>Um platformer rápido e desafiador.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/250/150?random=12" alt="Jogo">
+            <h3>Star Drift</h3>
+            <p>Corridas futuristas no espaço sideral.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/250/150?random=13" alt="Jogo">
+            <h3>Dungeon Souls</h3>
+            <p>Derrote monstros e colete tesouros!</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="formulario">
+    <h2>📝 Cadastre-se</h2>
+    <p>Ganhe 10% de desconto no primeiro mês!</p>
+
+    <form onsubmit="enviarFormulario(event)">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+        <input type="email" id="email" placeholder="Seu e-mail" required>
+
+        <select id="genero" required>
+            <option value="">Gênero favorito</option>
+            <option value="Ação">Ação</option>
+            <option value="Aventura">Aventura</option>
+            <option value="RPG">RPG</option>
+            <option value="Corrida">Corrida</option>
+            <option value="Indie">Indie</option>
+        </select>
+
+        <button type="submit" class="btn-primary">Cadastrar</button>
+    </form>
+
+    <p id="mensagem" class="mensagem"></p>
+</section>
+
+<footer>
+    <p>GameBox © 2025 — Todos os direitos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
